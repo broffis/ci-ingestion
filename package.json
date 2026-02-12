@@ -1,0 +1,31 @@
+{
+  "name": "ci-ingestion",
+  "version": "1.0.0",
+  "description": "Mock Project for Debugging CI Issue",
+  "main": "dist/app.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/broffis/ci-ingestion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/broffis/ci-ingestion/issues"
+  },
+  "homepage": "https://github.com/broffis/ci-ingestion#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.2.3",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.9.3"
+  }
+}
